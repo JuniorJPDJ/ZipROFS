@@ -1,6 +1,6 @@
-FROM        python:3.15.2-alpine@sha256:0f9552bb28711333da16915ec146f5e6bb44a7fdac9ced15dc17c2e0206346dd
+FROM        python:3.15.3-alpine@sha256:13776e2caf0d34b5e76aedb7cec8682d4912b694e2cfda15ec7391124c1d211b
 
-# renovate: datasource=repology depName=alpine_3_24/fuse versioning=loose
+# renovate: datasource=repology depName=alpine_3_25/fuse versioning=loose
 ARG         FUSE_VERSION="2.9.9-r7"
 
 ARG         TARGETPLATFORM
